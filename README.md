@@ -4,6 +4,10 @@ Tracker de viajes: mapa del mundo interactivo (SVG generado con d3-geo a partir 
 
 Proyecto de práctica de Zentenio (metodología de vibe coding de Matías Heluani). Ver `../CLAUDE.md` para las convenciones generales de esta carpeta.
 
+## Demo
+
+https://anmrucv-pbi.github.io/atlas-de-sellos-practica/
+
 ## Desarrollo
 
 ```bash

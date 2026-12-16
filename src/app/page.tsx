@@ -31,7 +31,7 @@ export default function Home() {
   }
 
   useEffect(() => {
-    fetch("/countries.json")
+    fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/countries.json`)
       .then((r) => r.json())
       .then((geo: CountryFeatureCollection) => {
         const continentesValidos: readonly string[] = CONTINENTES;
